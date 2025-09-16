@@ -23,7 +23,7 @@ This wiki provides detailed information about each service, API endpoints, and s
 - **Spring Cloud Gateway** – API Gateway  
 - **Netflix Eureka** – Service discovery  
 - **Maven** – Build tool  
-- **Java 17** – Programming language  
+- **Java 21** – Programming language  
 
 
 ## 🚀 Quick Links
