@@ -20,7 +20,7 @@ All protected endpoints use **cookie-based authentication** – tokens are issue
 | `GET`  | `/me`              | Get profile of the current user              | ✅ |
 
 
-## 📖 API Reference
+## API Reference
 
 ### Signup
 ```http
