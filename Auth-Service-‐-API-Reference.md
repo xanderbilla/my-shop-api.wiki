@@ -4,7 +4,7 @@ Authentication & authorization microservice for the Spring Microservices Shop Ap
 All protected endpoints use **cookie-based authentication** – tokens are issued as HTTP-only cookies.
 
 
-## 📑 API Endpoints Overview
+## API Endpoints Overview
 
 | Method | Endpoint           | Description                                  | Auth Required |
 |--------|--------------------|----------------------------------------------|---------------|
@@ -22,7 +22,7 @@ All protected endpoints use **cookie-based authentication** – tokens are issue
 
 ## 📖 API Reference
 
-### 📝 Signup
+### Signup
 ```http
 POST /signup
 ````
@@ -39,7 +39,7 @@ POST /signup
 }
 ```
 
-### 🔑 Signin
+### Signin
 
 ```http
 POST /signin
@@ -57,7 +57,7 @@ POST /signin
 **Response:** HTTP-only cookie with token.
 
 
-### ♻ Refresh Token
+### Refresh Token
 
 ```http
 POST /refresh-token
@@ -69,7 +69,7 @@ Refreshes access token using the **auth cookie**.
 No request body.
 
 
-### ✅ Verify Account
+### Verify Account
 
 ```http
 POST /verify
@@ -85,7 +85,7 @@ POST /verify
 ```
 
 
-### 🔁 Resend OTP
+### Resend OTP
 
 ```http
 POST /resend-otp
@@ -100,7 +100,7 @@ POST /resend-otp
 ```
 
 
-### 🔒 Forgot Password
+### Forgot Password
 
 ```http
 POST /forgot-password
@@ -115,7 +115,7 @@ POST /forgot-password
 ```
 
 
-### 🔑 Reset Password
+### Reset Password
 
 ```http
 POST /reset-password
@@ -132,7 +132,7 @@ POST /reset-password
 ```
 
 
-### 🔄 Change Password
+### Change Password
 
 ```http
 POST /change-password
@@ -150,7 +150,7 @@ POST /change-password
 ```
 
 
-### 🛡 Get Roles
+### Get Roles
 
 ```http
 GET /role
@@ -168,7 +168,7 @@ No request parameters.
 ```
 
 
-### 👤 Get Current User
+### Get Current User
 
 ```http
 GET /me
