@@ -8,7 +8,7 @@ This wiki provides detailed information about each service, API endpoints, and s
 ## 📚 Documentation Index
 
 ### Core Services
-- [🔐 Auth Service](./Auth-Service) – Authentication & authorization  
+- [🔐 Auth Service](https://github.com/xanderbilla/spring-microservice/wiki/Auth-Service-%E2%80%90-API-Reference) – Authentication & authorization  
 - [👑 Admin Service](./Admin-Service) – Administrative operations  
 - [👤 Client Service](./Client-Service) – Customer operations  
 
